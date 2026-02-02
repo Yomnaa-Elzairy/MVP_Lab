@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">lab 2</string>
+    <string name="add_to_favorite">Add to favorite</string>
+    <string name="exit">exit\n</string>
+    <string name="get_fav_products">Get fav products</string>
+    <string name="empty">Empty</string>
+    <string name="get_all_products">Get all products</string>
+    <string name="delete_movie">Delete Product\n</string>
+</resources>
